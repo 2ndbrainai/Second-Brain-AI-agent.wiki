@@ -1,11 +1,11 @@
 # Welcome to the Second-Brain-AI-agent wiki!
 
-🧠 ## Second Brain AI agent
+🧠 Second Brain AI agent
 
 Introducing the Second Brain AI Agent Project: Empowering Your Personal Knowledge Management
 Are you overwhelmed with the information you collect daily? Do you often find yourself lost in a sea of markdown files, videos, web pages, and PDFs? What if there's a way to seamlessly index, search, and even interact with all this content like never before? Welcome to the future of Personal Knowledge Management: The Second Brain AI Agent Project.
 
-📝 ## Inspired by Tiago Forte's Second Brain Concept
+## 📝 Inspired by Tiago Forte's Second Brain Concept
 
 Tiago Forte's groundbreaking idea of the Second Brain has revolutionized the way we think about note-taking. It’s not just about jotting down ideas; it's about creating a powerful tool that enhances learning and creativity. Learn more about Building a Second Brain by Tiago Forte [here](https://fortelabs.com/blog/basboverview/).
 
